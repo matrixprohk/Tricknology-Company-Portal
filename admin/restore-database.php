@@ -16,6 +16,9 @@ if (!isset($_SESSION['id'])) {
     exit;
 }
 
+require_once("../config/auth.php");
+requireRole("admin");
+
 include("../config/database.php");
 
 $message = "";
